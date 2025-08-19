@@ -29,19 +29,18 @@ Follow the steps below to run the app locally:
 
 ### 🛠️ Steps
 
-```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/expense_manager.git
-cd expense_manager
+- git clone https://github.com/your-username/expense_manager.git
+- cd expense_manager
 
 # 2. Install dependencies
-flutter pub get
+- flutter pub get
 
 # 3. Generate necessary files (Isar collections, adapters, etc.)
-flutter pub run build_runner build --delete-conflicting-outputs
+- flutter pub run build_runner build --delete-conflicting-outputs
 
 # 4. Run the app
-flutter run 
+- flutter run
 
 
 ## 🖼️ UI Overview
